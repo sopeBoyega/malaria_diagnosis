@@ -4,8 +4,9 @@ from pathlib import Path
 import os
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-print(BASE_DIR)
+
 DATASET_PATH = BASE_DIR / "malaria" / "cell_images"
+
 
 PARASITIZED_PATH = DATASET_PATH / "Parasitized"
 UNINFECTED_PATH = DATASET_PATH / "Uninfected"
@@ -14,9 +15,11 @@ MODEL_PATH = BASE_DIR / "malaria_resnet_model.keras"
 PLOT_PATH = BASE_DIR / "training_plot.png"
 
 # derive the training, validation, and testing directories
-TRAIN_PATH = os.path.sep.join([BASE_DIR, "training"])
-VAL_PATH = os.path.sep.join([BASE_DIR, "validation"])
-TEST_PATH = os.path.sep.join([BASE_DIR, "testing"])
+TRAIN_PATH = os.path.sep.join([str(BASE_DIR), "training"])
+VAL_PATH = os.path.sep.join([str(BASE_DIR), "validation"])
+TEST_PATH = os.path.sep.join([str(BASE_DIR), "testing"])
+
+
 
 
 TRAIN_SPLIT = 0.8
