@@ -10,6 +10,7 @@ __pycache__/
 
 # training artifacts
 *.keras
-training_plot.png
 plot.png
 training_log.csv
+
+# training_plot.png is intentionally tracked -- the README embeds it
