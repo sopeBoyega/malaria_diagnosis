@@ -1,5 +1,15 @@
 malaria
 cell_images.zip
-testing 
+testing
 training
 validation
+
+.venv/
+__pycache__/
+*.pyc
+
+# training artifacts
+*.keras
+training_plot.png
+plot.png
+training_log.csv
